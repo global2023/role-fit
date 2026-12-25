@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="zh" data-theme="luxury">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Role Fit — LinkedIn 10 职位 × 简历匹配评估</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/daisyui@5.5.19/daisyui.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/daisyui@5.5.19/themes.css">
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.2.4/dist/index.global.js"></script>
+<style>
+  *, *::before, *::after { box-sizing: border-box; }
+  :where(.grid, .flex) > * { min-width: 0; }
+  :where(p, h1, h2, h3, h4, li, td, th, .badge) { overflow-wrap: anywhere; }
+  .stars { letter-spacing: 1px; }
+</style>
+</head>
+<body class="bg-base-200 min-h-screen">
+<main class="max-w-7xl mx-auto p-4 sm:p-8 space-y-6">
+
+  <header class="space-y-2">
+    <h1 class="text-3xl font-bold">Role Fit 评估</h1>
+    <p class="text-base-content/70">LinkedIn 10 个职位 × 简历匹配 · 2026-12-26 · 数据源：<code class="text-sm">job-hunter/data/jobs.json</code>（li-* 前缀）</p>
+    <div class="text-sm text-base-content/60">简历基线：Waymo（eval pipeline · LLM-as-a-judge · agentic triage · team agent 自动修 ticket/写 PR）· Oracle Senior Principal / Bar Raiser · Amazon（CNN+RL · 70% ticket-time ↓ · $30M ARR）· Side Projects（Model Foundry CPT→SFT→DPO · Agent Orchestrator）· 多 harness（DSH / OpenCode / Codex / Pi）</div>
+  </header>
+
+  <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+    <div class="stat bg-base-100 rounded-box shadow-sm">
+      <div class="stat-title">首选</div>
+      <div class="stat-value text-xl">Anthropic Multi-Agent</div>
+      <div class="stat-desc">★★★★★ · $405K–$485K</div>
+    </div>
+    <div class="stat bg-base-100 rounded-box shadow-sm">
+      <div class="stat-title">薪资上限最高</div>
+      <div class="stat-value text-xl">OpenAI Presence</div>
+      <div class="stat-desc">★★★★☆ · $347K–$469K</div>
+    </div>
+    <div class="stat bg-base-100 rounded-box shadow-sm">
+      <div class="stat-title">建议跳过</div>
+      <div class="stat-value text-xl">DeepMind Sr. Staff</div>
+      <div class="stat-desc">硬门槛：大规模分布式训练经验</div>
+    </div>
+  </div>
+
+  <div class="overflow-x-auto bg-base-100 rounded-box shadow">
+    <table class="table table-zebra">
+      <thead>
+        <tr>
+          <th>#</th>
+          <th>职位</th>
+          <th>薪资</th>
+          <th>匹配</th>
+          <th>为什么是这家 / 这个团队</th>
+          <th>判断与风险</th>
+          <th>投递</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr class="bg-success/10">
+          <td class="font-bold">1</td>
+          <td><div class="font-semibold">Anthropic Staff+ MLE, Multi-Agent Systems</div><div class="text-xs text-base-content/50">San Francisco · li-4499041916</div></td>
+          <td class="whitespace-nowrap">$405K–$485K</td>
+          <td><span class="stars text-success">★★★★★</span></td>
+          <td>Anthropic 正用 Claude 自建 agent swarm 做基础设施运维——「用 agent 做工程」是核心工程文化；你的 team agent（自动修 ticket/写 PR/追踪进度）是同构经验。JD 明说用 Claude Code 做主力开发，你日常就用 OpenCode/Codex 多 harness，文化零切换成本。</td>
+          <td><span class="badge badge-success badge-sm">首选</span> JD 核心 = agent harness + 编排 + agent 安全执行 infra 任务，与 Agent Orchestrator 几乎一一对应；「open design space、用证据检验观点」正是 eval 背景优势区。<br><span class="text-warning text-sm">风险：Staff+ 级别，需补 K8s/生产运维叙事</span></td>
+          <td><a class="btn btn-primary btn-sm" href="https://www.linkedin.com/jobs/view/4499041916/" target="_blank" rel="noopener">Apply ↗</a></td>
+        </tr>
+        <tr>
+          <td class="font-bold">2</td>
+          <td><div class="font-semibold">OpenAI Presence</div><div class="text-xs text-base-content/50">San Francisco · li-4491408231</div></td>
+          <td class="whitespace-nowrap">$347K–$469K</td>
+          <td><span class="stars text-success">★★★★☆</span></td>
+          <td>OpenAI 把「agent 上线后持续改进」当产品级问题做：investigate 生产对话 → 复现为 eval → Codex 修复 → 度量上线效果——就是你在 Waymo 的 LLM-as-a-judge + triage + 改进循环的语音版。薪资上限为 10 岗最高。</td>
+          <td>eval 角度极强匹配。语音/realtime 是新领域，但 JD 重点是 agent quality/eval infra 而非语音本身，学习成本可控。</td>
+          <td><a class="btn btn-outline btn-sm" href="https://www.linkedin.com/jobs/view/4491408231/" target="_blank" rel="noopener">Apply ↗</a></td>
+        </tr>
+        <tr>
+          <td class="font-bold">3</td>
+          <td><div class="font-semibold">Anthropic Staff GTM AI Engineering</div><div class="text-xs text-base-content/50">Bay Area Remote · li-4485788493</div></td>
+          <td class="whitespace-nowrap">$320K–$405K</td>
+          <td><span class="stars text-success">★★★★</span></td>
+          <td>Anthropic 自己的销售团队已在和 agent 协作（「Claudification」）：build agents that run Anthropic's own GTM——agent 能力最先在内部变现，反馈闭环最短；且 Bay Area Remote。</td>
+          <td>agents + eval frameworks（behavior benchmarks、生产监控、ROI 度量）双匹配；Amazon 70% ticket-time 削减是现成 ROI 故事。<br><span class="text-warning text-sm">风险：面向内部销售场景非前沿产品，动机需讲清</span></td>
+          <td><a class="btn btn-outline btn-sm" href="https://www.linkedin.com/jobs/view/4485788493/" target="_blank" rel="noopener">Apply ↗</a></td>
+        </tr>
+        <tr>
+          <td class="font-bold">4</td>
+          <td><div class="font-semibold">OpenAI API Agents</div><div class="text-xs text-base-content/50">San Francisco · li-4476855640</div></td>
+          <td class="whitespace-nowrap">$295K–$445K</td>
+          <td><span class="stars text-success">★★★★</span></td>
+          <td>API Agents 是把 Codex 能力泛化到全生态的共享 harness 团队——你用过 DSH/OpenCode/Codex/Pi 多套 harness，站在用户视角知道 harness 缺什么；JD 明言「software and systems engineering rather than model training」，避开训练规模短板。</td>
+          <td>shared agent harness/tools/infra 对口。<br><span class="text-warning text-sm">风险：要求资深后端，Rust/分布式服务运营是短板，需靠 Agent Orchestrator 撑</span></td>
+          <td><a class="btn btn-outline btn-sm" href="https://www.linkedin.com/jobs/view/4476855640/" target="_blank" rel="noopener">Apply ↗</a></td>
+        </tr>
+        <tr>
+          <td class="font-bold">5</td>
+          <td><div class="font-semibold">OpenAI Cooperative AI</div><div class="text-xs text-base-content/50">San Francisco · li-4417180062</div></td>
+          <td class="whitespace-nowrap">$266K–$445K</td>
+          <td><span class="stars">★★★☆</span></td>
+          <td>「scaling OpenAI with OpenAI」：用 OpenAI 自家模型自动化 OpenAI 自己的运营，内部客户就在几个 pod 之外，反馈速度最快；team agent 自动修 ticket 经验直接对口。</td>
+          <td>知识系统 + 自动化 agent 系统对口。<br><span class="text-warning text-sm">风险：偏内部工具/全栈，前沿性低于其他 OpenAI 岗</span></td>
+          <td><a class="btn btn-outline btn-sm" href="https://www.linkedin.com/jobs/view/4417180062/" target="_blank" rel="noopener">Apply ↗</a></td>
+        </tr>
+        <tr>
+          <td class="font-bold">6</td>
+          <td><div class="font-semibold">OpenAI Plugin Ecosystem</div><div class="text-xs text-base-content/50">Redwood City · li-4468183310</div></td>
+          <td class="whitespace-nowrap">$185K–$490K</td>
+          <td><span class="stars">★★★☆</span></td>
+          <td>押注 MCP 开放标准 + ChatGPT/Codex 插件生态，是 agent 能力分发给第三方开发者的通道；你实际评估过 opencode-mem 插件、深度使用 harness 插件机制，有一线用户谈资。</td>
+          <td>MCP/skills/connectors 平台对口；薪资带宽极宽说明级别弹性大。<br><span class="text-warning text-sm">风险：product-minded 权重高，纯 infra 叙事不够</span></td>
+          <td><a class="btn btn-outline btn-sm" href="https://www.linkedin.com/jobs/view/4468183310/" target="_blank" rel="noopener">Apply ↗</a></td>
+        </tr>
+        <tr>
+          <td class="font-bold">7</td>
+          <td><div class="font-semibold">NVIDIA Sr. Staff AI Agent Platform</div><div class="text-xs text-base-content/50">Santa Clara · li-4479904556</div></td>
+          <td class="whitespace-nowrap">未公开</td>
+          <td><span class="stars">★★★</span></td>
+          <td>NVIDIA 要做全公司统一 agent 平台（注册→部署→执行→销毁全生命周期），框架无关设计意味着要懂多种 harness 的人——你的多 harness 经验罕见地直接值钱；Waymo CI/CD 对口 GitLab CI/Argo 要求。</td>
+          <td>agent 生命周期平台 + CI/CD + 框架无关 harness/skills/memory/OTEL 对口。<br><span class="text-warning text-sm">风险：多租户 K8s、Kafka、Argo 深度要求高；Sr. Staff 级别</span></td>
+          <td><a class="btn btn-outline btn-sm" href="https://www.linkedin.com/jobs/view/4479904556/" target="_blank" rel="noopener">Apply ↗</a></td>
+        </tr>
+        <tr>
+          <td class="font-bold">8</td>
+          <td><div class="font-semibold">OpenAI Cloud Agents</div><div class="text-xs text-base-content/50">San Francisco · li-4424661267</div></td>
+          <td class="whitespace-nowrap">$347K–$445K</td>
+          <td><span class="stars text-warning">★★☆</span></td>
+          <td>Cloud Agents 是 Codex/ChatGPT/API 长时运行 agent 的云底座（沙箱、隔离、secrets、成本），是 agent 规模化的必经之路，平台位置关键。</td>
+          <td>编排/沙箱/隔离云基础设施岗。分布式系统与云 infra 生产经验薄，Rust 加分项没有。<br><span class="text-warning text-sm">可投但胜率低于同薪资带其他岗</span></td>
+          <td><a class="btn btn-ghost btn-sm" href="https://www.linkedin.com/jobs/view/4424661267/" target="_blank" rel="noopener">Apply ↗</a></td>
+        </tr>
+        <tr>
+          <td class="font-bold">9</td>
+          <td><div class="font-semibold">OpenAI API Frontiers</div><div class="text-xs text-base-content/50">San Francisco · li-4464841499</div></td>
+          <td class="whitespace-nowrap">$266K–$445K</td>
+          <td><span class="stars text-warning">★★☆</span></td>
+          <td>API Frontiers 握有 Responses API 这条模型→开发者的核心路径，所有新模型能力都从这里进生产——位置核心但要求纯后端硬功夫。</td>
+          <td>streaming、超时/取消、staged rollout、Rust 优先的纯后端岗。<br><span class="text-warning text-sm">与 eval/agent 主线偏离最大</span></td>
+          <td><a class="btn btn-ghost btn-sm" href="https://www.linkedin.com/jobs/view/4464841499/" target="_blank" rel="noopener">Apply ↗</a></td>
+        </tr>
+        <tr class="bg-error/10">
+          <td class="font-bold">10</td>
+          <td><div class="font-semibold">Google DeepMind Sr. Staff</div><div class="text-xs text-base-content/50">Mountain View · li-4500975710</div></td>
+          <td class="whitespace-nowrap">$262K–$364K</td>
+          <td><span class="stars text-error">★☆☆</span></td>
+          <td>DeepMind 平台岗本可与研究工程背景沾边，但 JD 的硬门槛把路堵死。</td>
+          <td><span class="badge badge-error badge-sm">不建议</span> minimum qualifications 明确要求「large-scale distributed training and model parallelism」——简历刻意不写大规模训练（会被追问全参训练），硬门槛直接不过。</td>
+          <td><a class="btn btn-ghost btn-sm btn-disabled" href="https://www.linkedin.com/jobs/view/4500975710/" target="_blank" rel="noopener">跳过</a></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="card bg-base-100 shadow-sm">
+    <div class="card-body p-5">
+      <h2 class="card-title text-lg">行动建议</h2>
+      <ol class="list-decimal ml-5 space-y-1 text-sm">
+        <li><b>先投 #1 Anthropic Multi-Agent + #2 OpenAI Presence</b>：eval×agent 主线正中靶心，薪资带最高。</li>
+        <li>#3 Anthropic GTM 作保底强选项（remote）。</li>
+        <li>OpenAI 系 4 个 SWE 岗（API Agents / Cooperative / Plugin / Cloud）可打包投，内部流程并行不冲突。</li>
+        <li>投 #1/#2 前简历微调：Summary 或 bullet 显式写出 <code>agent harness</code> 关键词（现在只列 DSH/OpenCode/Codex/Pi 名字）。</li>
+        <li>DeepMind 跳过；API Frontiers / Cloud Agents 若投，需准备后端深挖题。</li>
+      </ol>
+    </div>
+  </div>
+
+  <footer class="text-xs text-base-content/50">设计来源：Lavish 推荐 Tailwind v4 + DaisyUI v5（job-hunter 项目无既有设计系统）。同内容 Markdown 版：<code>FIT-ASSESSMENT-20261226.md</code></footer>
+</main>
+</body>
+</html>
